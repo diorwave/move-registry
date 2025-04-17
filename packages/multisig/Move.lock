@@ -2,7 +2,7 @@
 
 [move]
 version = 3
-manifest_digest = "7458D9D9088C2269FB1348529EF2674602C91CAFA66C17697FB977A3AE3191DB"
+manifest_digest = "5B1E5AFC31FA15FA71C04FDB13F1EE0C30555A760C35E8F1379782CFC9F7F2F0"
 deps_digest = "060AD7E57DFB13104F21BE5F5C3759D03F0553FC3229247D9A7A6B45F50D03A3"
 dependencies = [
   { id = "AccountExtensions", name = "AccountExtensions" },
@@ -43,6 +43,6 @@ dependencies = [
 
 [env.testnet]
 chain-id = "4c78adac"
-original-published-id = "0x45473e7747b0f740c3cdf51cc255f3dc5ff9a628da6899860865b7ff82afcc1a"
-latest-published-id = "0x45473e7747b0f740c3cdf51cc255f3dc5ff9a628da6899860865b7ff82afcc1a"
+original-published-id = "0x137981cf95fa9b980c58310460170116ef4542690d06c75cf634813228dab095"
+latest-published-id = "0x137981cf95fa9b980c58310460170116ef4542690d06c75cf634813228dab095"
 published-version = "1"
