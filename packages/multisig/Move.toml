@@ -1,21 +1,21 @@
 [package]
 name = "AccountMultisig"
 edition = "2024.beta"
-license = "MIT"
+license = "Apache-2.0"
 authors = [ "Thouny (thouny@tuta.io)" ]
 
 [dependencies.AccountProtocol]
-git = "https://github.com/account-tech/move-framework.git"
-subdir = "packages/protocol"
-rev = "main"
+local = "../../../move-framework/packages/protocol"
 
 [dependencies.AccountExtensions]
-git = "https://github.com/account-tech/move-framework.git"
-subdir = "packages/extensions"
-rev = "main"
+local = "../../../move-framework/packages/extensions"
 
+[dependencies.Sui]
+git = "https://github.com/MystenLabs/sui.git"
+subdir = "crates/sui-framework/packages/sui-framework"
+rev = "testnet"
 
 [addresses]
-account_multisig = "0x5b249579964953a3f49ed605ff0329302c0c218e1603fbb9921e19bfacb901a8"
-account_protocol = "0x77a39df37fab5b6d47c9976f114ef1ac21313edee5a446135c08fdbaf615b623"
-account_extensions = "0x6e4d4fd65ffc3e7b09969bcfc34d4ec0b5bd640279f0027849884af404e9bc09"
+account_multisig = "0x137981cf95fa9b980c58310460170116ef4542690d06c75cf634813228dab095"
+account_protocol = "0x27f3d8af66a6253c07b3c2576a429bc96c89adee14f49318a9ce21a842fd8552"
+account_extensions = "0xbcd8105d33da551047e81e523f6bc2646f5bb7ba2ba31cf5f06e9073ef0600ce"
